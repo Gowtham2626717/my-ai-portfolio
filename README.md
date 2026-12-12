@@ -1,1 +1,2 @@
-# my-ai-portfolio
+#NAME : A. GOWTHAM SAI
+#DEPARTMENT : ECE
