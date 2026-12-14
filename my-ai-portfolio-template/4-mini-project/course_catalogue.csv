@@ -1,0 +1,123 @@
+course_id,title,provider,level,hours,skills_taught,prerequisite_id
+CRS001,Introduction to Programming,CodeStart,Beginner,12,programming fundamentals;variables;data types,
+CRS002,Python Fundamentals,CodeStart,Beginner,18,Python;variables;loops;functions,
+CRS003,Python Control Flow,CodeStart,Beginner,10,Python;conditionals;loops,CRS001
+CRS004,Python Functions and Modules,CodeStart,Beginner,12,Python;functions;modules;code reuse,CRS002
+CRS005,Python Data Structures,CodeStart,Intermediate,16,Python;lists;tuples;dictionaries;sets,CRS002
+CRS006,Object-Oriented Programming with Python,CodeStart,Intermediate,18,Python;classes;objects;inheritance,
+CRS007,Python File Handling,CodeStart,Intermediate,10,Python;file handling;exceptions,
+CRS008,Python for Data Analysis,DataPath Academy,Intermediate,22,Python;NumPy;Pandas;data analysis,CRS005
+CRS009,Introduction to SQL,DataPath Academy,Beginner,14,SQL;databases;SELECT; filtering,
+CRS010,SQL Joins and Aggregation,DataPath Academy,Intermediate,12,SQL;joins;GROUP BY;aggregation,CRS009
+CRS011,Database Design Basics,DataPath Academy,Beginner,16,database design;ER diagrams;normalization,
+CRS012,Advanced SQL Queries,DataPath Academy,Advanced,18,SQL;window functions;CTEs;query optimization,CRS010
+CRS013,Excel Essentials,OfficeWorks,Beginner,10,Excel;formulas;formatting;workbooks,
+CRS014,Excel Data Analysis,OfficeWorks,Intermediate,16,Excel;pivot tables;charts;data cleaning,
+CRS015,Power BI Fundamentals,DataPath Academy,Beginner,18,Power BI;data modeling;visualization,
+CRS016,Power BI Dashboards,DataPath Academy,Intermediate,20,Power BI;DAX;dashboards;reports,CRS015
+CRS017,Statistics for Data Science,DataPath Academy,Beginner,20,statistics;probability;distributions,
+CRS018,Exploratory Data Analysis,DataPath Academy,Intermediate,18,EDA;Pandas;visualization;data cleaning,
+CRS019,Data Visualization with Python,DataPath Academy,Intermediate,14,Matplotlib;Seaborn;charts;storytelling,
+CRS020,Introduction to Data Science,DataPath Academy,Beginner,24,data science;statistics;Python;workflow,
+CRS021,Machine Learning Foundations,AI Learning Hub,Intermediate,26,machine learning;supervised learning;model evaluation,CRS020
+CRS022,Regression Analysis,AI Learning Hub,Intermediate,16,regression;scikit-learn;statistics,CRS020
+CRS023,Classification Algorithms,AI Learning Hub,Intermediate,18,classification;decision trees;SVM,CRS020
+CRS024,Clustering Techniques,AI Learning Hub,Intermediate,14,clustering;K-means;unsupervised learning,CRS020
+CRS025,Feature Engineering,AI Learning Hub,Advanced,16,feature engineering;encoding;scaling,
+CRS026,Model Evaluation and Validation,AI Learning Hub,Advanced,14,cross-validation;metrics;model validation,
+CRS027,Deep Learning Fundamentals,AI Learning Hub,Advanced,28,neural networks;backpropagation;deep learning,CRS021
+CRS028,Natural Language Processing Basics,AI Learning Hub,Intermediate,20,NLP;text preprocessing;tokenization,
+CRS029,Computer Vision Essentials,AI Learning Hub,Intermediate,22,computer vision;OpenCV;image processing,
+CRS030,Generative AI Fundamentals,AI Learning Hub,Beginner,12,generative AI;LLMs;prompting;responsible AI,
+CRS031,Prompt Engineering,AI Learning Hub,Beginner,8,prompt engineering;LLMs;instruction design,
+CRS032,Building AI Applications,AI Learning Hub,Advanced,24,LLM APIs;Python;application development,CRS030
+CRS033,Cloud Computing Basics,CloudCampus,Beginner,14,cloud computing;IaaS;PaaS;SaaS,
+CRS034,AWS Cloud Practitioner Prep,CloudCampus,Beginner,20,AWS;cloud services;security;billing,
+CRS035,Azure Fundamentals,CloudCampus,Beginner,18,Azure;cloud concepts;identity,
+CRS036,Cloud Architecture,CloudCampus,Advanced,28,cloud architecture;scalability;resilience,CRS033
+CRS037,Linux Command Line,DevOps School,Beginner,12,Linux;terminal;files;permissions,
+CRS038,Git and GitHub Essentials,DevOps School,Beginner,10,Git;GitHub;version control;branching,
+CRS039,Docker Fundamentals,DevOps School,Intermediate,16,Docker;containers;images;Dockerfiles,CRS037
+CRS040,Kubernetes Basics,DevOps School,Advanced,24,Kubernetes;pods;deployments;services,CRS039
+CRS041,CI/CD Pipeline Design,DevOps School,Advanced,20,CI/CD;automation;pipelines;deployment,
+CRS042,DevOps Foundations,DevOps School,Intermediate,18,DevOps;Git;CI/CD;collaboration,
+CRS043,HTML and CSS Basics,WebCraft Institute,Beginner,16,HTML;CSS;web structure;styling,
+CRS044,JavaScript Fundamentals,WebCraft Institute,Beginner,20,JavaScript;DOM;events;functions,CRS043
+CRS045,Responsive Web Design,WebCraft Institute,Intermediate,14,CSS;responsive design;media queries,
+CRS046,React Fundamentals,WebCraft Institute,Intermediate,22,React;components;props;state,CRS044
+CRS047,Advanced React Patterns,WebCraft Institute,Advanced,20,React;hooks;context;performance,
+CRS048,Node.js Backend Development,WebCraft Institute,Intermediate,24,Node.js;Express;REST APIs,
+CRS049,REST API Design,WebCraft Institute,Intermediate,16,REST;HTTP;API design;JSON,
+CRS050,Full-Stack Web Development,WebCraft Institute,Advanced,40,React;Node.js;databases;REST APIs,
+CRS051,Java Programming Basics,CodeStart,Beginner,20,Java;syntax;variables;control flow,
+CRS052,Java Object-Oriented Programming,CodeStart,Intermediate,18,Java;OOP;inheritance;interfaces,
+CRS053,Data Structures in Java,CodeStart,Intermediate,24,Java;arrays;linked lists;trees,
+CRS054,C Programming Fundamentals,CodeStart,Beginner,18,C;syntax;pointers;functions,
+CRS055,C++ Programming Basics,CodeStart,Beginner,20,C++;syntax;OOP;STL,
+CRS056,Algorithms and Complexity,CodeStart,Intermediate,22,algorithms;Big O;sorting;searching,
+CRS057,Advanced Data Structures,CodeStart,Advanced,26,graphs;heaps;tries;dynamic programming,
+CRS058,Software Engineering Principles,TechSkills Institute,Beginner,16,SDLC;requirements;design;testing,
+CRS059,Agile and Scrum Essentials,TechSkills Institute,Beginner,8,Agile;Scrum;sprints;backlog,
+CRS060,Software Testing Fundamentals,TechSkills Institute,Beginner,14,testing;test cases;bug reporting,
+CRS061,Automation Testing with Selenium,TechSkills Institute,Advanced,22,Selenium;automation;Java;test frameworks,
+CRS062,Cybersecurity Fundamentals,SecureNet Academy,Beginner,18,cybersecurity;threats;CIA triad;security hygiene,
+CRS063,Network Security Basics,SecureNet Academy,Intermediate,20,network security;firewalls;encryption,
+CRS064,Ethical Hacking Concepts,SecureNet Academy,Intermediate,22,ethical hacking;security assessment;vulnerability concepts,
+CRS065,Cryptography Essentials,SecureNet Academy,Advanced,18,cryptography;hashing;encryption;PKI,
+CRS066,Digital Forensics Introduction,SecureNet Academy,Intermediate,16,digital forensics;incident response;evidence handling,
+CRS067,Networking Fundamentals,SecureNet Academy,Beginner,18,networking;TCP/IP;OSI model;subnetting,
+CRS068,Routing and Switching,SecureNet Academy,Intermediate,24,routing;switching;VLANs;network protocols,CRS063
+CRS069,Internet of Things Basics,ElectroLearn,Beginner,16,IoT;sensors;connectivity;embedded systems,
+CRS070,Arduino for Beginners,ElectroLearn,Beginner,14,Arduino;C++;microcontrollers;sensors,
+CRS071,Raspberry Pi Projects,ElectroLearn,Intermediate,18,Raspberry Pi;Linux;GPIO;Python,
+CRS072,Embedded C Programming,ElectroLearn,Intermediate,22,embedded C;microcontrollers;registers,CRS069
+CRS073,Digital Electronics,ElectroLearn,Beginner,20,logic gates;Boolean algebra;flip-flops,
+CRS074,Analog Electronics,ElectroLearn,Intermediate,22,diodes;transistors;amplifiers;circuits,
+CRS075,Microprocessor Fundamentals,ElectroLearn,Intermediate,20,microprocessors;assembly;architecture,
+CRS076,VLSI Design Introduction,ElectroLearn,Advanced,28,VLSI;Verilog;digital design;CMOS,
+CRS077,Signals and Systems,ElectroLearn,Intermediate,24,signals;systems;Fourier transform;convolution,
+CRS078,Wireless Communication Basics,ElectroLearn,Intermediate,22,wireless;modulation;RF;communication systems,
+CRS079,Project Management Basics,CareerSpring,Beginner,12,project management;scope;schedule;risks,
+CRS080,Business Communication,CareerSpring,Beginner,8,communication;presentations;professional writing,
+CRS081,Technical Writing Essentials,CareerSpring,Beginner,10,technical writing;documentation;editing,
+CRS082,Public Speaking Skills,CareerSpring,Beginner,8,public speaking;storytelling;presentation,
+CRS083,Critical Thinking and Problem Solving,CareerSpring,Beginner,10,critical thinking;problem solving;decision making,
+CRS084,Time Management,CareerSpring,Beginner,6,time management;prioritization;planning,
+CRS085,Leadership Fundamentals,CareerSpring,Intermediate,12,leadership;teamwork;delegation,
+CRS086,Team Collaboration,CareerSpring,Beginner,6,collaboration;feedback;conflict resolution,
+CRS087,Entrepreneurship Basics,CareerSpring,Beginner,14,entrepreneurship;business models;market research,
+CRS088,Digital Marketing Fundamentals,MarketMinds,Beginner,16,digital marketing;SEO;social media;analytics,
+CRS089,Search Engine Optimization,MarketMinds,Intermediate,14,SEO;keywords;on-page optimization;analytics,
+CRS090,Social Media Marketing,MarketMinds,Beginner,12,social media;content planning;engagement,
+CRS091,Content Marketing Strategy,MarketMinds,Intermediate,16,content marketing;strategy;audience research,
+CRS092,Google Analytics Fundamentals,MarketMinds,Intermediate,12,web analytics;metrics;reporting,
+CRS093,Graphic Design Basics,CreativeStudio,Beginner,18,graphic design;typography;color theory;layout,
+CRS094,UI Design Fundamentals,CreativeStudio,Beginner,16,UI design;wireframes;visual hierarchy,
+CRS095,UX Research Methods,CreativeStudio,Intermediate,18,UX research;interviews;usability testing,
+CRS096,Figma for Interface Design,CreativeStudio,Intermediate,14,Figma;prototyping;components;design systems,
+CRS097,Video Editing Essentials,CreativeStudio,Beginner,16,video editing;storyboarding;transitions,
+CRS098,Photography Fundamentals,CreativeStudio,Beginner,12,photography;composition;exposure;lighting,
+CRS099,Financial Literacy,BizLearn,Beginner,10,budgeting;saving;interest;financial planning,
+CRS100,Accounting Fundamentals,BizLearn,Beginner,18,accounting;ledgers;balance sheets;income statements,
+CRS101,Business Analytics,BizLearn,Intermediate,20,business analytics;KPIs;Excel;data interpretation,
+CRS102,Supply Chain Fundamentals,BizLearn,Beginner,16,supply chain;inventory;logistics;procurement,
+CRS103,Human Resource Management,BizLearn,Intermediate,18,HR;recruitment;performance management,
+CRS104,Introduction to Economics,BizLearn,Beginner,14,economics;supply and demand;markets,
+CRS105,Product Management Essentials,BizLearn,Intermediate,18,product management;roadmaps;user stories,
+CRS106,Customer Relationship Management,BizLearn,Beginner,12,CRM;customer lifecycle;service;retention,
+CRS107,Renewable Energy Fundamentals,GreenTech Learning,Beginner,16,renewable energy;solar;wind;sustainability,
+CRS108,Solar PV System Design,GreenTech Learning,Intermediate,22,solar PV;system sizing;inverters;installation concepts,CRS105
+CRS109,Energy Storage Technologies,GreenTech Learning,Advanced,18,batteries;energy storage;grid integration,
+CRS110,Environmental Sustainability,GreenTech Learning,Beginner,10,sustainability;climate;waste management,
+CRS111,Electric Vehicle Technology,GreenTech Learning,Intermediate,20,EVs;batteries;motors;charging systems,
+CRS112,Technical Interview Preparation,CareerSpring,Intermediate,12,interview skills;technical communication;problem solving,
+CRS113,Career Readiness and Resume Writing,CareerSpring,Beginner,8,resume writing;job search;career planning,
+CRS114,Research Methods for Beginners,TechSkills Institute,Beginner,14,research methods;literature review;data collection,
+CRS115,MATLAB Fundamentals,ElectroLearn,Beginner,18,MATLAB;matrices;scripts;plotting,
+CRS116,MATLAB for Engineering Applications,ElectroLearn,Intermediate,20,MATLAB;signal processing;simulation;visualization,CRS110
+CRS117,Introduction to Blockchain,TechSkills Institute,Beginner,14,blockchain;distributed ledgers;consensus,
+CRS118,Smart Contract Development Concepts,TechSkills Institute,Advanced,22,smart contracts;Solidity;blockchain security,
+CRS119,Data Ethics and Privacy,SecureNet Academy,Beginner,8,data ethics;privacy;responsible data use,
+CRS120,MLOps Foundations,AI Learning Hub,Advanced,22,MLOps;model deployment;monitoring;pipelines,CRS021
+CRS121,Time Series Forecasting,DataPath Academy,Advanced,18,time series;forecasting;ARIMA;model evaluation,CRS020
+CRS122,Reinforcement Learning Basics,AI Learning Hub,Advanced,24,reinforcement learning;agents;rewards;Q-learning,CRS021
